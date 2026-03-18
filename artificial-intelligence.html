@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ChatGPT - OpenAI</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="ChatAi">
+        <div class="SideBar">
+            <div class="Container">
+                <div class="UperSidebar">
+                    <div class="MainLogo">
+                        <div class="logo">
+                            <img src="images/logo.png" alt="ChatGPT Logo" />
+                            <h1 class="logoHeading">Logo</h1>
+                        </div>
+                        <label class="sidebar-icon" for="sidebar-toggle">
+                            <img src="images/sidebar-icon.png" alt="Toggle sidebar" />
+                        </label>
+                    </div>
+                    <div class="Menu">
+                        <ul>
+                            <li><img src="images/new-chat.png" alt=""><a class="nav-link" href="#">New Chat</a></li>
+                            <li><img src="images/search-thin.png" alt=""><a class="nav-link" href="#">Search Chats</a>
+                            </li>
+                            <li><img src="images/chats-teardrop.png" alt=""><a class="nav-link" href="#">All Chats</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="recentChats">
+                        <h2>Recent</h2>
+                        <ul>
+                            <li><a class="" href="#">Marketing email ideas</a>
+                                <div class="menu-container">
+                                    <button class="three-dots-btn">
+                                        <img src="images/threeDots.png" alt="Options">
+                                    </button>
+                                    <div class="dropdown-menu">
+                                        <button><img src="images/lucide_share.png" alt=""> Share</button>
+                                        <button><img src="images/mynaui_edit.png" alt=""> Rename</button>
+                                        <hr class="divder">
+                                        <button><img src="images/mynaui_pin.png" alt=""> Pin Chat</button>
+                                        <button><img src="images/solar_archive-linear.png" alt=""> Archive</button>
+                                        <button class="delete-btn"><img src="images/proicons_delete.png" alt=""> Delete</button>
+                                    </div>
+                                </div>
+                            </li>
+                            <li><a class="" href="#">Product launch plan</a><div class="menu-container">
+                                    <button class="three-dots-btn">
+                                        <img src="images/threeDots.png" alt="Options">
+                                    </button>
+                                    <div class="dropdown-menu">
+                                        <button><img src="images/lucide_share.png" alt=""> Share</button>
+                                        <button><img src="images/mynaui_edit.png" alt=""> Rename</button>
+                                        <hr class="divder">
+                                        <button><img src="images/mynaui_pin.png" alt=""> Pin Chat</button>
+                                        <button><img src="images/solar_archive-linear.png" alt=""> Archive</button>
+                                        <button class="delete-btn"><img src="images/proicons_delete.png" alt=""> Delete</button>
+                                    </div>
+                                </div></li>
+                            <li><a class="" href="#">Blog content ideas</a><div class="menu-container">
+                                    <button class="three-dots-btn">
+                                        <img src="images/threeDots.png" alt="Options">
+                                    </button>
+                                    <div class="dropdown-menu">
+                                        <button><img src="images/lucide_share.png" alt=""> Share</button>
+                                        <button><img src="images/mynaui_edit.png" alt=""> Rename</button>
+                                        <hr class="divder">
+                                        <button><img src="images/mynaui_pin.png" alt=""> Pin Chat</button>
+                                        <button><img src="images/solar_archive-linear.png" alt=""> Archive</button>
+                                        <button class="delete-btn"><img src="images/proicons_delete.png" alt=""> Delete</button>
+                                    </div>
+                                </div></li>
+                            <li><a class="" href="#">AI trends summarys</a><div class="menu-container">
+                                    <button class="three-dots-btn">
+                                        <img src="images/threeDots.png" alt="Options">
+                                    </button>
+                                    <div class="dropdown-menu">
+                                        <button><img src="images/lucide_share.png" alt=""> Share</button>
+                                        <button><img src="images/mynaui_edit.png" alt=""> Rename</button>
+                                        <hr class="divder">
+                                        <button><img src="images/mynaui_pin.png" alt=""> Pin Chat</button>
+                                        <button><img src="images/solar_archive-linear.png" alt=""> Archive</button>
+                                        <button class="delete-btn"><img src="images/proicons_delete.png" alt=""> Delete</button>
+                                    </div>
+                                </div></li>
+                            <li><a class="" href="#">Artificial intelligence</a><div class="menu-container">
+                                    <button class="three-dots-btn">
+                                        <img src="images/threeDots.png" alt="Options">
+                                    </button>
+                                    <div class="dropdown-menu">
+                                        <button><img src="images/lucide_share.png" alt=""> Share</button>
+                                        <button><img src="images/mynaui_edit.png" alt=""> Rename</button>
+                                        <hr class="divder">
+                                        <button><img src="images/mynaui_pin.png" alt=""> Pin Chat</button>
+                                        <button><img src="images/solar_archive-linear.png" alt=""> Archive</button>
+                                        <button class="delete-btn"><img src="images/proicons_delete.png" alt=""> Delete</button>
+                                    </div>
+                                </div></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="LowerSidebar">
+                    <div class="profile-section">
+                        <div class="profile-left">
+                            <img src="images/profileIcon.png" alt="Profile" class="profile-img" />
+                            <span class="username">User name</span>
+                        </div>
+                        <button class="menu-dots" aria-label="More options">
+                            <img src="images/threeDots.png" alt="">
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="ChatArea">
+            <div class="chatTop">
+                <button class="chat-version">
+                    <h2>Chat AI 1.0</h2>
+                    <img src="images/solar_arrow-up-line-duotone.png" alt="Chat AI version" />
+                </button>
+                <div class="ChatHeader">
+                    <a class="">
+                        <img src="images/stash_person-light.png" alt="">
+                    </a>
+                </div>
+            </div>
+            <div class="ChatContent chat-Column">
+                <div class="chatContainer">
+
+                    <!-- User -->
+                    <div class="message user">
+                        <div class="bubble">Explain artificial intelligence in simple terms.</div>
+                    </div>
+
+                    <!-- AI -->
+                    <div class="message ai">
+                        <div class="bubble">
+                            Artificial intelligence (AI) is technology that allows computers to perform tasks that
+                            normally
+                            require human intelligence.
+                            <br><br>
+                            For example, AI can understand language, recognize images, analyze data, and make
+                            predictions.
+                            <br><br>
+                            Tools like chat assistants use AI to understand your questions and generate helpful
+                            responses.
+                            <div class="actions">
+                                <span><img src="images/Group.png" alt=""></span>
+                                <span><img src="images/solar_upload-linear.png" alt=""></span>
+                                <span><img src="images/mage_reload.png" alt=""></span>
+                                <span><img src="images/weui_more-filled.png" alt=""></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- User -->
+                    <div class="message user">
+                        <div class="bubble">Can you give me a real-world example?</div>
+                    </div>
+
+                    <!-- AI -->
+                    <div class="message ai">
+                        <div class="bubble">
+                            Sure. A common example is email spam filtering.
+                            <br><br>
+                            AI systems analyze incoming emails and learn to recognize
+                            patterns that indicate spam. Over time, the system becomes
+                            better at identifying unwanted messages and keeping your
+                            inbox clean.
+                            <div class="actions">
+                                <span><img src="images/Group.png" alt=""></span>
+                                <span><img src="images/solar_upload-linear.png" alt=""></span>
+                                <span><img src="images/mage_reload.png" alt=""></span>
+                                <span><img src="images/weui_more-filled.png" alt=""></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- User -->
+                    <div class="message user">
+                        <div class="bubble">What industries use AI the most?</div>
+                    </div>
+
+                    <!-- AI -->
+                    <div class="message ai">
+                        <div class="bubble">
+                            AI is widely used across many industries including:
+                            <br><br>
+                            • Healthcare – medical image analysis and diagnostics<br>
+                            • Finance – fraud detection and risk analysis<br>
+                            • Retail – personalized product recommendations
+                            <div class="actions">
+                                <span><img src="images/Group.png" alt=""></span>
+                                <span><img src="images/solar_upload-linear.png" alt=""></span>
+                                <span><img src="images/mage_reload.png" alt=""></span>
+                                <span><img src="images/weui_more-filled.png" alt=""></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- User -->
+                    <div class="message user">
+                        <div class="bubble">What industries use AI the most?</div>
+                    </div>
+
+                    <!-- AI -->
+                    <div class="message ai">
+                        <div class="bubble">
+                            AI is widely used across many industries including:
+                            <br><br>
+                            • Healthcare – medical image analysis and diagnostics<br>
+                            • Finance – fraud detection and risk analysis<br>
+                            • Retail – personalized product recommendations
+                            <div class="actions">
+                                <span><img src="images/Group.png" alt=""></span>
+                                <span><img src="images/solar_upload-linear.png" alt=""></span>
+                                <span><img src="images/mage_reload.png" alt=""></span>
+                                <span><img src="images/weui_more-filled.png" alt=""></span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="input-text">
+                    <div class="chat-input">
+                        <div class="left-icon">
+                            <img src="images/iconoir_plus.png" alt="">
+                        </div>
+                        <input type="text" placeholder="Ask anything...">
+                        <div class="send-btn">
+                            <img src="images/solar_arrow-up-broken.png" alt="">
+                        </div>
+                    </div>
+                    <span>Chat AI can make mistakes, Double check your answers.</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+<script src="script.js"></script>
+</html>
