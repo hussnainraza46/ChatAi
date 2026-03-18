@@ -11,6 +11,18 @@
   --semiMuted: #0F172A66;
   --border: #e2e8f0;
   --radius: 12px;
+
+  /* Font Sizes */
+    --fs-small: 12px;
+    --fs-medium: 14px;  /* Normal text ke liye */
+    --fs-large: 18px;   /* Sub-headings ke liye */
+    --fs-xl: 24px;      /* Main Logo ya Heading ke liye */
+
+    /* Font Weights (Boldness) */
+    --fw-regular: 400;
+    --fw-medium: 500;
+    --fw-bold: 700;
+
 }
 
 * {
@@ -307,7 +319,7 @@ body {
   background: var(--text);
   font-family: "Instrument Sans", sans-serif;
   color: white;
-  font-weight: 700;
+  font-weight: 400;
   cursor: pointer;
   transition: transform 160ms ease, filter 160ms ease;
 }
