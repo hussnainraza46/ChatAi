@@ -115,8 +115,18 @@
         </div>
         <div class="ChatArea">
             <div class="ChatHeader">
-                <button class="chatLogin">Login</button>
-                <img src="images/help-question.png" alt="Help">
+                <div class="mobile-header-left">
+                    <button class="mobile-menu-btn" aria-label="Open menu">
+                        <img src="images/sidebar-icon.png" alt="Menu">
+                    </button>
+                    <span class="mobile-version">Chat AI 1.0</span>
+                </div>
+                <div class="mobile-header-right">
+                    <button class="chatLogin">Login</button>
+                    <button class="help-btn" aria-label="Help">
+                        <img src="images/help-question.png" alt="Help">
+                    </button>
+                </div>
             </div>
             <div class="ChatContent">
                 <!-- Chat messages will go here -->
@@ -151,6 +161,9 @@
 
         </div>
     </div>
+
+    <div class="mobile-backdrop" aria-hidden="true"></div>
+
 </body>
 <script src="script.js"></script>
 </html>

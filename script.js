@@ -64,3 +64,49 @@ sidebarBtn.addEventListener('mouseleave', () => {
         sidebarImg.src = logoIconPath;
     }
 });
+
+// Mobile sidebar open/close
+const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+const mobileBackdrop = document.querySelector('.mobile-backdrop');
+
+function closeMobileSidebar() {
+    sidebar.classList.remove('open');
+    mobileBackdrop?.classList.remove('show');
+    document.body.classList.remove('sidebar-open');
+}
+
+function openMobileSidebar() {
+    sidebar.classList.add('open');
+    mobileBackdrop?.classList.add('show');
+    document.body.classList.add('sidebar-open');
+}
+
+if (mobileMenuBtn) {
+    mobileMenuBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        if (sidebar.classList.contains('open')) {
+            closeMobileSidebar();
+        } else {
+            openMobileSidebar();
+        }
+    });
+}
+
+if (mobileBackdrop) {
+    mobileBackdrop.addEventListener('click', closeMobileSidebar);
+}
+
+window.addEventListener('resize', () => {
+    if (window.innerWidth > 900) {
+        closeMobileSidebar();
+    }
+});
+
+// Close sidebar when a sidebar link is tapped on mobile
+document.querySelectorAll('.SideBar a').forEach(link => {
+    link.addEventListener('click', () => {
+        if (window.innerWidth <= 900) {
+            closeMobileSidebar();
+        }
+    });
+});

@@ -122,10 +122,15 @@
         </div>
         <div class="ChatArea">
             <div class="chatTop">
-                <button class="chat-version">
-                    <h2>Chat AI 1.0</h2>
-                    <img src="images/solar_arrow-up-line-duotone.png" alt="Chat AI version" />
-                </button>
+                <div class="mobile-header-left">
+                    <button class="mobile-menu-btn" aria-label="Open menu">
+                        <img src="images/sidebar-icon.png" alt="Menu">
+                    </button>
+                    <button class="chat-version">
+                        <h2>Chat AI 1.0</h2>
+                        <img src="images/solar_arrow-up-line-duotone.png" alt="Chat AI version" />
+                    </button>
+                </div>
                 <div class="ChatHeader">
                     <a class="">
                         <img src="images/stash_person-light.png" alt="">
@@ -239,11 +244,14 @@
                             <img src="images/solar_arrow-up-broken.png" alt="">
                         </div>
                     </div>
-                    <span>Chat AI can make mistakes, Double check your answers.</span>
+                    <span style="position: fixed; bottom: 0; z-index: 999;">Chat AI can make mistakes, Double check your answers.</span>
                 </div>
             </div>
         </div>
     </div>
+
+    <div class="mobile-backdrop" aria-hidden="true"></div>
+
 </body>
 <script src="script.js"></script>
 </html>
