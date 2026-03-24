@@ -380,7 +380,7 @@ body {
 }
 .ChatContent {
   flex: 1;
-  min-height: 0;
+  min-height: 100%;
   padding: 1.75rem 2rem;
   overflow-y: auto;
   display: flex;
@@ -526,6 +526,7 @@ body {
     display: flex;
     align-items: center;
     justify-content: space-between;
+    padding-right: 10px;
 }
 .chat-version h2{
     font-size: 20px;
